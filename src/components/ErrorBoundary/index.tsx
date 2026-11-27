@@ -27,10 +27,7 @@ export class ErrorBoundary extends Component<Props, State> {
   }
 
   public componentDidCatch(error: Error, errorInfo: ErrorInfo) {
-    // Logging do erro
     console.error('Error Boundary capturou um erro:', error, errorInfo);
-    
-    // Enviar para serviço de monitoramento
     this.logErrorToService(error, errorInfo);
     
     this.setState({

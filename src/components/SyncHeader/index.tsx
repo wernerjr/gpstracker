@@ -1,6 +1,6 @@
 import { 
-  ArrowPathIcon, // Substitui FaSync
-  TrashIcon // Substitui FaTrash
+  ArrowPathIcon,
+  TrashIcon
 } from '@heroicons/react/24/outline';
 import styles from './styles.module.css';
 

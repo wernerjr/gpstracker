@@ -58,7 +58,6 @@ export const syncLocations = async (): Promise<SyncResult> => {
       };
     }
 
-    // Usa a nova função para obter todos os registros não sincronizados
     const unsynced = await db.getAllUnsynced();
     console.log('Total de registros para sincronizar:', unsynced.length);
     
